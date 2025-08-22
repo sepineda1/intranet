@@ -1,0 +1,11 @@
+# Archivos de entorno
+.env
+
+# Archivos de log
+php_errorlog
+*.log
+
+# Carpetas temporales / escritura
+/writable/
+/updates/
+/files/
